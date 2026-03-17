@@ -1,0 +1,8 @@
+AWS-Cloud-Watch-Creating-Alarms:
+--------------------------------
+yum install stress -y
+stress --cpu 10
+
+AWS-Cloud-Watch-Creating-Customized-Metrices:
+---------------------------------------------
+aws cloudwatch put-metric-data --metric-name spmatrics --namespace spnamesp --value `ps -a |wc -l` --dimensions InstanceId=i-048d3ab4e3a668ea4,InstanceType=t3.micro
