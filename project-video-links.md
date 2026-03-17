@@ -7,11 +7,11 @@
 
 AWS Cloud Watch | Part-01 | Creating and Sharing Dashboard   
 
-        https://youtu.be/4Xty78Cf8m4](https://youtu.be/EpBzENYycWE
+        https://youtu.be/EpBzENYycWE
 
 AWS Cloud Watch | Part-02 | Creating Alarms 
 
-        https://youtu.be/abB9g_NpXBE](https://youtu.be/-5WqR98iRt4
+        https://youtu.be/-5WqR98iRt4
 
 AWS Cloud Watch | Part-03 | Creating Customized Metrices    
 
